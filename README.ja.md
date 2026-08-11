@@ -4,6 +4,8 @@
 
 言語： [简体中文](README.md) · [English](README.en.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
+🌐 リソースサイト：[BrowserHub](https://browserhub.co/)
+
 ## 入口
 
 - 🌐 [指紋ブラウザ一覧](README.en.md#-anti-detect-browsers)

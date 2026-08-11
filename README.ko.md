@@ -4,6 +4,8 @@
 
 언어: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
+🌐 리소스 웹사이트: [BrowserHub](https://browserhub.co/)
+
 ## 바로가기
 
 - 🌐 [핑거프린트 브라우저 목록](README.en.md#-anti-detect-browsers)

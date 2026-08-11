@@ -4,6 +4,8 @@ Guía abierta de navegadores de huellas digitales, herramientas de detección, a
 
 Idiomas: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · **Español** · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
+🌐 Sitio de recursos: [BrowserHub](https://browserhub.co/)
+
 ## Secciones
 
 - 🌐 [Navegadores](README.en.md#-anti-detect-browsers)

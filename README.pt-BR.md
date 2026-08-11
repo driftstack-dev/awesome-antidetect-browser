@@ -4,6 +4,8 @@ Um guia aberto sobre navegadores de fingerprint, ferramentas de detecção, auto
 
 Idiomas: [简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · **Português** · [Русский](README.ru.md)
 
+🌐 Site de recursos: [BrowserHub](https://browserhub.co/)
+
 ## Seções
 
 - 🌐 [Navegadores](README.en.md#-anti-detect-browsers)
