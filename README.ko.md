@@ -6,11 +6,11 @@
 
 ## 바로가기
 
-- [핑거프린트 브라우저](docs/ko/browsers.md)
-- [탐지 및 테스트 도구](docs/ko/detection-tools.md)
-- [자동화 도구](docs/ko/automation-tools.md)
-- [핑거프린트 기술](docs/ko/fingerprint-technologies.md)
-- [연구 자료](docs/ko/research.md)
-- [EasyBR](https://www.ebrower.com/)
+- 🌐 [핑거프린트 브라우저 목록](README.en.md#-anti-detect-browsers)
+- 🔍 [탐지 및 테스트 도구](https://browserleaks.com/)
+- 🤖 [Playwright](https://playwright.dev/) · [Puppeteer](https://pptr.dev/) · [Selenium](https://www.selenium.dev/)
+- 🌍 [IP 리소스](https://github.com/xxjrq/ipinfo)
+- 🧩 [브라우저 핑거프린트 기술](README.en.md#-fingerprint-technology)
+- 🥇 [EasyBR](https://www.ebrower.com/)
 
 각 서비스의 이용 약관과 관련 법률을 준수하세요.

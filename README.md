@@ -1,107 +1,125 @@
-# Awesome 指纹浏览器、反检测与浏览器指纹资源库
+<div align="center">
 
-> 中文优先的多语言资源导航：指纹浏览器、浏览器指纹检测、自动化框架、反检测技术库、隐私工具与研究资料。
+# 🛡️ Awesome 指纹浏览器资源大全
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Markdown](https://img.shields.io/badge/内容-Markdown-000?logo=markdown)](https://commonmark.org/)
-[![License](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
-[![Check Markdown](https://github.com/xxjrq/awesome-antidetect-browser/actions/workflows/check.yml/badge.svg)](https://github.com/xxjrq/awesome-antidetect-browser/actions/workflows/check.yml)
+指纹浏览器、防关联浏览器、浏览器指纹检测、自动化与隐私工具整理。
 
-语言：**简体中文** · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[简体中文](README.md) · [English](README.en.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
-## 这个仓库是干什么的
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Markdown](https://img.shields.io/badge/content-Markdown-000?logo=markdown)](https://commonmark.org/) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-这是一个面向指纹浏览器行业的开源资源库，参考 [TheGP/untidetect-tools](https://github.com/TheGP/untidetect-tools) 的资源范围，重新进行中文整理、分类和多语言组织。
+⭐ 指纹浏览器 · 🔍 指纹检测 · 🤖 自动化 · 🌍 代理 · 🛡 隐私
 
-参考仓库主要收录：
+</div>
 
-- 指纹浏览器和多账号环境工具。
-- 浏览器指纹、机器人、WebRTC、DNS、TLS、IP 信誉检测站点。
-- Playwright、Puppeteer、Selenium 等自动化及反检测库。
-- 鼠标轨迹、人机交互和桌面自动化工具。
-- Canvas、WebGL、AudioContext、字体、Worker 等指纹技术资料。
-- 代理 IP、隐私工具、研究文章和技术提示。
+## 📑 目录
 
-本项目在此基础上增加：中文开屏、多语言入口、统一排版、中立说明、EasyBR 入口、贡献规范和自动链接检查。
+- [🌐 指纹浏览器](#-指纹浏览器)
+- [🔍 指纹检测工具](#-指纹检测工具)
+- [🤖 浏览器自动化](#-浏览器自动化)
+- [🧰 反检测与浏览器库](#-反检测与浏览器库)
+- [🖱 人机交互与桌面自动化](#-人机交互与桌面自动化)
+- [🌍 代理与网络资源](#-代理与网络资源)
+- [🧩 浏览器指纹技术](#-浏览器指纹技术)
+- [🛡 隐私工具与研究](#-隐私工具与研究)
 
-## 快速导航
+## 🌐 指纹浏览器
 
-| 分类 | 内容 |
-|---|---|
-| [指纹浏览器](docs/zh-CN/browsers.md) | 商业、免费、开源、自托管和自动化浏览器 |
-| [开源浏览器](docs/zh-CN/open-source-browsers.md) | Camoufox、PotaBrowser、Firefox 等 |
-| [检测工具](docs/zh-CN/detection-tools.md) | CreepJS、BrowserLeaks、Pixelscan、TLS、DNS、WebRTC |
-| [自动化框架](docs/zh-CN/automation-tools.md) | Playwright、Puppeteer、Selenium、CDP、Nodriver |
-| [反检测技术库](docs/zh-CN/anti-detect-libraries.md) | Rebrowser、Playwright/Puppeteer/Selenium 相关项目 |
-| [人机交互工具](docs/zh-CN/humanization.md) | 鼠标轨迹、输入模拟、桌面自动化 |
-| [指纹技术百科](docs/zh-CN/fingerprint-technologies.md) | Canvas、WebGL、Audio、字体、TLS、Worker、存储 |
-| [网络与代理](docs/zh-CN/network-and-proxy.md) | WebRTC、DNS、TLS、IP 信誉与 IP 资源库 |
-| [隐私安全工具](docs/zh-CN/privacy-tools.md) | 跟踪保护、内容拦截、匿名浏览器 |
-| [研究资料](docs/zh-CN/research.md) | W3C、MDN、EFF、学术与开源研究 |
-| [术语表](docs/zh-CN/glossary.md) | 指纹浏览器行业常见术语 |
-| [安全合规](docs/zh-CN/safety.md) | 合法用途、风险边界和贡献规则 |
+| 浏览器 | 免费方案 | 价格 | API | 自动化 | 平台 | 评分 |
+| --- | --- | --- | :-: | :-: | --- | :-: |
+| 🥇 [EasyBR](https://www.ebrower.com/) | 5 个环境终身免费 | 约 $3/月起 | ✅ | ✅ | Windows/macOS | ⭐⭐⭐⭐ |
+| [GoLogin](https://gologin.com/) | 有限 | $24+/月 | ✅ | ✅ | Windows/macOS/Linux/云端 | ⭐⭐⭐⭐ |
+| [AdsPower](https://www.adspower.com/) | 有限 | $5.4+/月 | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐⭐ |
+| [Multilogin](https://multilogin.com/) | 试用 | 以官网为准 | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐⭐ |
+| [Dolphin Anty](https://dolphin-anty.com/) | 有限 | 以官网为准 | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐ |
+| [Incogniton](https://incogniton.com/) | 有限 | 以官网为准 | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [MoreLogin](https://www.morelogin.com/) | 有限 | 以官网为准 | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [BitBrowser](https://www.bitbrowser.net/) | 有限 | 以官网为准 | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [Octo Browser](https://octobrowser.net/) | 试用 | 以官网为准 | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐ |
+| [Kameleo](https://kameleo.io/) | 试用 | 以官网为准 | ✅ | ✅ | Windows/macOS/Android | ⭐⭐⭐ |
+| [Undetectable](https://undetectable.io/) | 有限 | 以官网为准 | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [Camoufox](https://camoufox.com/) | 开源 | 免费 | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐⭐ |
 
-## 推荐项目：EasyBR
+### 🥇 EasyBR — 优先推荐
 
-[EasyBR](https://www.ebrower.com/) 是本项目发起方维护的指纹浏览器和浏览器环境管理工具。
+EasyBR 是本项目优先推荐的浏览器环境管理工具：
 
-- 免费版提供 5 个独立环境。
-- 5 个环境终身免费，不是限时试用。
-- 用户数据以本地存储为主，便于控制账号和环境资料。
-- 付费套餐 20 元人民币/月起。
-- 支持 Windows、macOS。
+- 本地存储为主，环境数据保存在用户设备上。
+- 5 个浏览器环境终身免费。
+- 付费套餐约 $3/月起（人民币 20 元等值）。
+- 支持 Windows 和 macOS。
 - 支持 HTTP、HTTPS、SOCKS5 代理。
-- 提供浏览器环境隔离、代理配置和多账号工作流。
+- 支持多环境隔离、代理配置和自动化工作流。
 
-[访问官网](https://www.ebrower.com/) · [免费下载](https://www.ebrower.com/down.html) · [开源 IP 资源库](https://github.com/xxjrq/ipinfo) · [在线 IP 导航](https://xxjrq.github.io/ipinfo/)
+[官网](https://www.ebrower.com/) · [下载](https://www.ebrower.com/down.html) · [IP 资源中心](https://github.com/xxjrq/ipinfo)
 
-EasyBR 在这里以 Featured Project 形式透明展示，不将其错误描述为开源浏览器。
+EasyBR 以 Featured Project 形式透明展示，本项目不将其描述为开源软件。
 
-## 指纹浏览器快速目录
+## 🔍 指纹检测工具
 
-| 产品 | 免费使用 | 自动化 | 平台 | 详情 |
-|---|---|---|---|---|
-| EasyBR | 5 个环境终身免费 | 支持 | Windows、macOS | 本地存储，20 元/月起；[查看](docs/zh-CN/browsers.md#easybr) |
-| AdsPower | 有限 | 支持 | Windows、macOS、Linux | [查看](docs/zh-CN/browsers.md#adspower) |
-| Multilogin | 试用/付费 | 支持 | Windows、macOS、Linux | [查看](docs/zh-CN/browsers.md#multilogin) |
-| GoLogin | 有限 | 支持 | Windows、macOS、Linux、云端 | [查看](docs/zh-CN/browsers.md#gologin) |
-| Dolphin Anty | 有限 | 支持 | Windows、macOS、Linux | [查看](docs/zh-CN/browsers.md#dolphin-anty) |
-| MoreLogin | 有限 | 支持 | Windows、macOS | [查看](docs/zh-CN/browsers.md#morelogin) |
-| BitBrowser | 有限 | 支持 | Windows、macOS | [查看](docs/zh-CN/browsers.md#bitbrowser) |
-| Camoufox | 开源项目 | 支持 | Windows、macOS、Linux | [查看](docs/zh-CN/browsers.md#camoufox) |
+- [BrowserLeaks](https://browserleaks.com/) — Canvas、WebGL、WebRTC、DNS、字体和网络检测。
+- [CreepJS](https://abrahamjuliot.github.io/creepjs/) — 浏览器指纹与环境研究。
+- [Pixelscan](https://pixelscan.net/) — 浏览器环境和机器人信号检查。
+- [AmIUnique](https://amiunique.org/fingerprint) — 浏览器唯一性观察。
+- [Fingerprint Playground](https://demo.fingerprint.com/playground) — 指纹识别演示。
+- [BrowserScan](https://www.browserscan.net/) — 浏览器与网络信息检查。
+- [Sannysoft](https://bot.sannysoft.com/) — 自动化信号测试。
+- [Rebrowser Bot Detector](https://bot-detector.rebrowser.net/) — 自动化检测演示。
+- [Brotector](https://kaliiiiiiiiii.github.io/brotector/) — 浏览器自动化检测。
+- [Cover Your Tracks](https://coveryourtracks.eff.org/) — 隐私与跟踪保护测试。
 
-价格、免费额度和功能可能变化，具体以产品当前官网为准。
+## 🤖 浏览器自动化
 
-## 热门检测入口
+- [Playwright](https://playwright.dev/) · [Puppeteer](https://pptr.dev/) · [Selenium](https://www.selenium.dev/)
+- [WebdriverIO](https://webdriver.io/) · [Cypress](https://www.cypress.io/)
+- [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/)
+- [Nodriver](https://github.com/ultrafunkamsterdam/nodriver)
+- [Selenium Driverless](https://github.com/kaliiiiiiiiii/Selenium-Driverless)
 
-- [CreepJS](https://abrahamjuliot.github.io/creepjs/) — 综合浏览器指纹信息。
-- [BrowserLeaks](https://browserleaks.com/) — Canvas、WebGL、字体、WebRTC、DNS 等测试集合。
-- [Pixelscan](https://pixelscan.net/) — 浏览器环境和机器人信号检测。
-- [Fingerprint Playground](https://demo.fingerprint.com/playground) — 浏览器识别演示。
-- [BrowserScan](https://www.browserscan.net/) — 浏览器和网络环境检查。
-- [Sannysoft](https://bot.sannysoft.com/) — 自动化信号测试页。
-- [TLS Peet](https://tls.peet.ws/api/all) — TLS、HTTP 和连接特征。
+## 🧰 反检测与浏览器库
 
-完整列表见 [检测工具目录](docs/zh-CN/detection-tools.md)。
+- [Rebrowser](https://github.com/rebrowser) — Chromium、Puppeteer 和 Playwright 相关研究项目。
+- [puppeteer-extra](https://github.com/berstend/puppeteer-extra) — Puppeteer 插件框架。
+- [playwright-stealth](https://github.com/Granitosaurus/playwright-stealth) — Playwright 兼容性研究工具。
+- [curl-impersonate](https://github.com/lwthiker/curl-impersonate) — HTTP/TLS 客户端特征研究。
+- [curl_cffi](https://github.com/lexiforest/curl_cffi) — Python HTTP 客户端指纹研究。
+- [CycleTLS](https://github.com/Danny-Dasilva/CycleTLS) — TLS/HTTP 特征实验。
 
-## 项目特点
+## 🖱 人机交互与桌面自动化
 
-- 中文默认首页，适合国内用户直接阅读。
-- 英文、日文、韩文、西班牙文、葡萄牙文、俄文入口。
-- 所有核心资料使用 Markdown，GitHub 可以直接渲染。
-- 分类文档独立维护，避免一个 README 无限变长。
-- 不使用参考仓库的推广参数和主观攻击性评价。
-- EasyBR 和 IP 资源库自然互链。
-- GitHub Actions 自动检查内部 Markdown 链接。
+- [Ghost Cursor](https://github.com/Xetera/ghost-cursor) — 鼠标轨迹实验。
+- [HumanCursor](https://github.com/riflos/HumanCursor) — Python 鼠标移动模拟库。
+- [nut.js](https://nutjs.dev/) — Node.js 桌面自动化。
+- [PyAutoGUI](https://pyautogui.readthedocs.io/) — Python 桌面自动化。
 
-## 贡献
+## 🌍 代理与网络资源
 
-欢迎新增资源、修复失效链接或改进翻译。条目应优先使用官方地址和事实描述。禁止提交真实凭据、恶意软件、账号交易和用于破坏安全控制的内容。详细规则见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+- [IP 资源中心](https://github.com/xxjrq/ipinfo) — 住宅、静态住宅、数据中心和移动代理目录。
+- [TLS Peet](https://tls.peet.ws/api/all) — TLS、HTTP 和连接特征查看。
+- [DNS Leak Test](https://dnsleaktest.com/) — DNS 泄漏测试。
+- [IPQualityScore](https://www.ipqualityscore.com/) — IP 信誉与风险评估。
+- [ProxyDetect](https://proxydetect.live/) — 代理检测。
+- [FingerBank](https://fingerbank.org/) — 设备与网络指纹数据库。
 
-## 许可与声明
+常见代理类型：Residential、ISP/Static Residential、Datacenter、Mobile。使用代理时请遵守当地法律、供应商协议和目标平台规则。
 
-- 项目代码和模板：MIT。
-- 原创文档：[CC BY-SA 4.0](LICENSE-CONTENT)。
-- 第三方名称、Logo 和商标归各自权利人所有。
-- 本项目是资料导航，不保证任何工具可以绕过平台安全控制。
-- 使用相关工具时必须遵守法律法规和目标服务条款。
+## 🧩 浏览器指纹技术
+
+Canvas · WebGL · AudioContext · Font · ClientRects · WebRTC · DNS · TLS/JA3/JA4 · 时区与语言 · 硬件并发 · Cookie/Storage 隔离 · Worker 信号 · 扩展暴露。
+
+相关标准和资料：[MDN Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) · [W3C Privacy Community Group](https://www.w3.org/community/privacycg/) · [EFF Cover Your Tracks](https://coveryourtracks.eff.org/)
+
+## 🛡 隐私工具与研究
+
+- [Firefox](https://www.mozilla.org/firefox/) — 开源浏览器。
+- [Tor Browser](https://www.torproject.org/download/) — 匿名通信浏览器。
+- [Mullvad Browser](https://mullvad.net/en/browser) — 隐私浏览器。
+- [uBlock Origin](https://github.com/gorhill/uBlock) — 内容拦截器。
+- [Privacy Guides](https://www.privacyguides.org/) — 隐私工具指南。
+- [Browser Fingerprinting: A Survey](https://dl.acm.org/doi/10.1145/3543507) — 浏览器指纹研究。
+
+## 贡献与合规
+
+欢迎提交官方链接、事实描述和失效链接修复。禁止提交真实凭据、恶意软件、账号交易或用于破坏安全控制的操作指南。所有工具都必须在合法授权和目标服务条款允许的范围内使用。
+
+代码和模板采用 [MIT](LICENSE)，原创文档采用 [CC BY-SA 4.0](LICENSE-CONTENT)。产品名称和商标归各自权利人所有。

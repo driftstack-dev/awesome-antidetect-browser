@@ -6,11 +6,11 @@ Idiomas: [简体中文](README.md) · [English](README.en.md) · [日本語](REA
 
 ## Seções
 
-- [Navegadores](docs/pt-BR/browsers.md)
-- [Ferramentas de detecção](docs/pt-BR/detection-tools.md)
-- [Automação](docs/pt-BR/automation-tools.md)
-- [Tecnologia de fingerprint](docs/pt-BR/fingerprint-technologies.md)
-- [Pesquisa](docs/pt-BR/research.md)
-- [EasyBR](https://www.ebrower.com/)
+- 🌐 [Navegadores](README.en.md#-anti-detect-browsers)
+- 🔍 [Ferramentas de detecção](https://browserleaks.com/)
+- 🤖 [Automação](https://playwright.dev/) · [Puppeteer](https://pptr.dev/) · [Selenium](https://www.selenium.dev/)
+- 🌍 [Recursos de IP](https://github.com/xxjrq/ipinfo)
+- 🧩 [Tecnologia de fingerprint](README.en.md#-fingerprint-technology)
+- 🥇 [EasyBR](https://www.ebrower.com/)
 
 Use os recursos de forma legal e respeite os termos de cada serviço.

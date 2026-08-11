@@ -6,11 +6,11 @@
 
 ## 入口
 
-- [指紋ブラウザ](docs/ja/browsers.md)
-- [検出・テストツール](docs/ja/detection-tools.md)
-- [自動化ツール](docs/ja/automation-tools.md)
-- [指紋技術](docs/ja/fingerprint-technologies.md)
-- [研究・仕様](docs/ja/research.md)
-- [EasyBR](https://www.ebrower.com/)
+- 🌐 [指紋ブラウザ一覧](README.en.md#-anti-detect-browsers)
+- 🔍 [検出・テストツール](https://browserleaks.com/)
+- 🤖 [Playwright](https://playwright.dev/) · [Puppeteer](https://pptr.dev/) · [Selenium](https://www.selenium.dev/)
+- 🌍 [IP リソース](https://github.com/xxjrq/ipinfo)
+- 🧩 [ブラウザ指紋技術](README.en.md#-fingerprint-technology)
+- 🥇 [EasyBR](https://www.ebrower.com/)
 
 情報は参考資料です。法令、サービス規約、プライバシー要件を必ず守って利用してください。

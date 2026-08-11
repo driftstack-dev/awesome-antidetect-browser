@@ -6,11 +6,11 @@
 
 ## Разделы
 
-- [Браузеры](docs/ru/browsers.md)
-- [Инструменты проверки](docs/ru/detection-tools.md)
-- [Автоматизация](docs/ru/automation-tools.md)
-- [Технологии fingerprint](docs/ru/fingerprint-technologies.md)
-- [Исследования](docs/ru/research.md)
-- [EasyBR](https://www.ebrower.com/)
+- 🌐 [Браузеры](README.en.md#-anti-detect-browsers)
+- 🔍 [Инструменты проверки](https://browserleaks.com/)
+- 🤖 [Автоматизация](https://playwright.dev/) · [Puppeteer](https://pptr.dev/) · [Selenium](https://www.selenium.dev/)
+- 🌍 [IP-ресурсы](https://github.com/xxjrq/ipinfo)
+- 🧩 [Технологии fingerprint](README.en.md#-fingerprint-technology)
+- 🥇 [EasyBR](https://www.ebrower.com/)
 
 Используйте материалы законно и соблюдайте условия соответствующих сервисов.

@@ -1,42 +1,120 @@
-# Awesome Anti-Detect Browser Resources
+<div align="center">
 
-> A multilingual, open resource guide to anti-detect browsers, browser fingerprinting, detection tools, automation libraries and privacy engineering.
+# 🛡️ Awesome Anti-Detect Browser
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Markdown](https://img.shields.io/badge/content-Markdown-000?logo=markdown)](https://commonmark.org/)
-[![License](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
+Curated anti-detect browsers, fingerprint detection, automation and privacy resources.
 
-Languages: [简体中文](README.md) · **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
+[English](README.en.md) · [简体中文](README.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Русский](README.ru.md)
 
-## About
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re) [![Markdown](https://img.shields.io/badge/content-Markdown-000?logo=markdown)](https://commonmark.org/) [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-This repository organizes the resource scope popularized by curated projects such as `TheGP/untidetect-tools`, while providing clearer categories, neutral descriptions, multilingual entry points and maintainable documentation.
+</div>
 
-- [Anti-detect browsers](docs/en/browsers.md)
-- [Open-source browsers](docs/en/open-source-browsers.md)
-- [Detection and testing tools](docs/en/detection-tools.md)
-- [Automation libraries](docs/en/automation-tools.md)
-- [Anti-detect libraries](docs/en/anti-detect-libraries.md)
-- [Humanization tools](docs/en/humanization.md)
-- [Fingerprint technology](docs/en/fingerprint-technologies.md)
-- [Privacy tools](docs/en/privacy-tools.md)
-- [Research and specifications](docs/en/research.md)
-- [Proxy resources](docs/en/network-and-proxy.md)
-- [Glossary](docs/en/glossary.md)
-- [Responsible use](docs/en/safety.md)
+## 📑 Contents
 
-## Featured project: EasyBR
+- [🌐 Anti-Detect Browsers](#-anti-detect-browsers)
+- [🔍 Fingerprint Detection Tools](#-fingerprint-detection-tools)
+- [🤖 Browser Automation](#-browser-automation)
+- [🧰 Anti-Detect and Browser Libraries](#-anti-detect-and-browser-libraries)
+- [🖱 Humanization and Desktop Automation](#-humanization-and-desktop-automation)
+- [🌍 Proxy and Network Resources](#-proxy-and-network-resources)
+- [🧩 Fingerprint Technology](#-fingerprint-technology)
+- [🛡 Privacy and Research](#-privacy-and-research)
 
-[EasyBR](https://www.ebrower.com/) is a fingerprint browser and isolated browser-environment manager maintained by the project sponsor. It provides five browser environments free for life, local-first data storage, HTTP/HTTPS/SOCKS5 proxy configuration, and paid plans starting at CNY 20 per month on Windows and macOS.
+## 🌐 Anti-Detect Browsers
 
-- [Website](https://www.ebrower.com/)
-- [Download](https://www.ebrower.com/down.html)
-- [Open IP resource center](https://github.com/xxjrq/ipinfo)
+| Browser | Free | Price | API | Automation | Platform | Rating |
+| --- | --- | --- | :-: | :-: | --- | :-: |
+| 🥇 [EasyBR](https://www.ebrower.com/) | 5 profiles for life | Approx. $3/mo* | ✅ | ✅ | Windows/macOS | ⭐⭐⭐⭐ |
+| [GoLogin](https://gologin.com/) | Limited | $24+/mo | ✅ | ✅ | Windows/macOS/Linux/cloud | ⭐⭐⭐⭐ |
+| [AdsPower](https://www.adspower.com/) | Limited | $5.4+/mo | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐⭐ |
+| [Multilogin](https://multilogin.com/) | Trial | Official site | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐⭐ |
+| [Dolphin Anty](https://dolphin-anty.com/) | Limited | Official site | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐ |
+| [Incogniton](https://incogniton.com/) | Limited | Official site | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [MoreLogin](https://www.morelogin.com/) | Limited | Official site | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [BitBrowser](https://www.bitbrowser.net/) | Limited | Official site | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [Octo Browser](https://octobrowser.net/) | Trial | Official site | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐ |
+| [Kameleo](https://kameleo.io/) | Trial | Official site | ✅ | ✅ | Windows/macOS/Android | ⭐⭐⭐ |
+| [Undetectable](https://undetectable.io/) | Limited | Official site | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [Camoufox](https://camoufox.com/) | Open source | Free | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐⭐ |
 
-EasyBR is presented transparently as a featured project and is not described as open source unless its own license says so.
+### 🥇 EasyBR — Featured
 
-## Contributing and license
+EasyBR is the featured browser-environment manager in this list:
 
-Add resources through a pull request or issue. Entries should use official links and factual summaries. Do not submit credentials, malware, account marketplaces or instructions intended to defeat security controls. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- Local-first storage for browser environments.
+- Five browser profiles free for life.
+- Paid plans start at approximately $3/month (CNY 20 equivalent).
+- Windows and macOS support.
+- HTTP, HTTPS and SOCKS5 proxy configuration.
+- Profile isolation, proxy management and automation workflows.
 
-Code and templates use MIT. Original documentation uses [CC BY-SA 4.0](LICENSE-CONTENT).
+[Website](https://www.ebrower.com/) · [Download](https://www.ebrower.com/down.html) · [IP resource center](https://github.com/xxjrq/ipinfo)
+
+EasyBR is presented transparently as a featured project; this repository does not describe it as open source.
+
+## 🔍 Fingerprint Detection Tools
+
+- [BrowserLeaks](https://browserleaks.com/) — Canvas, WebGL, WebRTC, DNS, font and network tests.
+- [CreepJS](https://abrahamjuliot.github.io/creepjs/) — Browser fingerprint research.
+- [Pixelscan](https://pixelscan.net/) — Browser environment and bot-signal checks.
+- [AmIUnique](https://amiunique.org/fingerprint) — Browser uniqueness observations.
+- [Fingerprint Playground](https://demo.fingerprint.com/playground) — Fingerprint identification demo.
+- [BrowserScan](https://www.browserscan.net/) — Browser and network inspection.
+- [Sannysoft](https://bot.sannysoft.com/) — Automation signal test.
+- [Rebrowser Bot Detector](https://bot-detector.rebrowser.net/) — Bot-detection demo.
+- [Brotector](https://kaliiiiiiiiii.github.io/brotector/) — Automation detection.
+- [Cover Your Tracks](https://coveryourtracks.eff.org/) — Privacy and tracking test.
+
+## 🤖 Browser Automation
+
+- [Playwright](https://playwright.dev/) · [Puppeteer](https://pptr.dev/) · [Selenium](https://www.selenium.dev/)
+- [WebdriverIO](https://webdriver.io/) · [Cypress](https://www.cypress.io/)
+- [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/)
+- [Nodriver](https://github.com/ultrafunkamsterdam/nodriver)
+- [Selenium Driverless](https://github.com/kaliiiiiiiiii/Selenium-Driverless)
+
+## 🧰 Anti-Detect and Browser Libraries
+
+- [Rebrowser](https://github.com/rebrowser) — Chromium, Puppeteer and Playwright research projects.
+- [puppeteer-extra](https://github.com/berstend/puppeteer-extra) — Puppeteer plugin framework.
+- [playwright-stealth](https://github.com/Granitosaurus/playwright-stealth) — Playwright compatibility research.
+- [curl-impersonate](https://github.com/lwthiker/curl-impersonate) — HTTP/TLS client fingerprint research.
+- [curl_cffi](https://github.com/lexiforest/curl_cffi) — Python HTTP client fingerprint research.
+- [CycleTLS](https://github.com/Danny-Dasilva/CycleTLS) — TLS/HTTP feature experiments.
+
+## 🖱 Humanization and Desktop Automation
+
+- [Ghost Cursor](https://github.com/Xetera/ghost-cursor) — Cursor path experiments.
+- [HumanCursor](https://github.com/riflos/HumanCursor) — Python cursor movement library.
+- [nut.js](https://nutjs.dev/) — Node.js desktop automation.
+- [PyAutoGUI](https://pyautogui.readthedocs.io/) — Python desktop automation.
+
+## 🌍 Proxy and Network Resources
+
+- [IP resource center](https://github.com/xxjrq/ipinfo) — Residential, ISP, datacenter and mobile proxy directory.
+- [TLS Peet](https://tls.peet.ws/api/all) — TLS, HTTP and connection characteristics.
+- [DNS Leak Test](https://dnsleaktest.com/) — DNS leak testing.
+- [IPQualityScore](https://www.ipqualityscore.com/) — IP reputation and risk assessment.
+- [ProxyDetect](https://proxydetect.live/) — Proxy detection.
+- [FingerBank](https://fingerbank.org/) — Device and network fingerprint database.
+
+Common proxy types include Residential, ISP/Static Residential, Datacenter and Mobile. Follow local law, provider agreements and target-platform rules.
+
+## 🧩 Fingerprint Technology
+
+Canvas · WebGL · AudioContext · Font · ClientRects · WebRTC · DNS · TLS/JA3/JA4 · timezone and language · hardware concurrency · Cookie/Storage isolation · Worker signals · extension exposure.
+
+References: [MDN Web APIs](https://developer.mozilla.org/en-US/docs/Web/API) · [W3C Privacy Community Group](https://www.w3.org/community/privacycg/) · [EFF Cover Your Tracks](https://coveryourtracks.eff.org/)
+
+## 🛡 Privacy and Research
+
+- [Firefox](https://www.mozilla.org/firefox/) · [Tor Browser](https://www.torproject.org/download/) · [Mullvad Browser](https://mullvad.net/en/browser)
+- [uBlock Origin](https://github.com/gorhill/uBlock) · [Privacy Guides](https://www.privacyguides.org/)
+- [Browser Fingerprinting: A Survey](https://dl.acm.org/doi/10.1145/3543507)
+
+## Contributing and Safety
+
+Submit official links, factual descriptions and broken-link fixes. Do not submit credentials, malware, account marketplaces or instructions intended to defeat security controls. Use all tools only with authorization and in compliance with applicable law and service terms.
+
+Code and templates use [MIT](LICENSE). Original documentation uses [CC BY-SA 4.0](LICENSE-CONTENT). Product names and trademarks belong to their respective owners.
