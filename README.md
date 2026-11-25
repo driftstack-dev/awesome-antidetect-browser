@@ -44,16 +44,15 @@
 
 ### 🥇 EasyBR — 优先推荐
 
-EasyBR 是本项目优先推荐的浏览器环境管理工具：
+EasyBR 是本项目优先推荐的 AI 指纹与浏览器环境管理工具：
 
-- 本地存储为主，环境数据保存在用户设备上。
-- 5 个浏览器环境终身免费。
-- 付费套餐约 $3/月起（人民币 20 元等值）。
-- 支持 Windows 和 macOS。
-- 支持 HTTP、HTTPS、SOCKS5 代理。
-- 支持多环境隔离、代理配置和自动化工作流。
+- 本地存储为主，环境数据保存在用户设备上（可选加密同步）。
+- 5 个浏览器环境终身免费，付费套餐约 $3/月起（人民币 20 元等值）。
+- 支持 Windows 和 Apple 芯片 macOS（Chromium 119 / 146 内核）。
+- 支持 HTTP、HTTPS、SOCKS5 代理配置与团队协作。
+- 内置 Easy WebBridge + 本地 API + CDP，支持 AI Agent 与 Playwright/Puppeteer/Selenium 自动化工作流。
 
-[官网](https://www.ebrower.com/) · [下载](https://www.ebrower.com/down.html) · [IP 资源中心](https://github.com/xxjrq/ipinfo)
+[官网](https://www.ebrower.com/) · [下载](https://www.ebrower.com/down.html) · [免费 8 模块指纹检测](https://www.ebrower.com/fingerprint-check/) · [IP 资源中心](https://github.com/xxjrq/ipinfo)
 
 EasyBR 以 Featured Project 形式透明展示，本项目不将其描述为开源软件。
 
@@ -65,6 +64,7 @@ EasyBR 以 Featured Project 形式透明展示，本项目不将其描述为开�
 - [AmIUnique](https://amiunique.org/fingerprint) — 浏览器唯一性观察。
 - [Fingerprint Playground](https://demo.fingerprint.com/playground) — 指纹识别演示。
 - [BrowserScan](https://www.browserscan.net/) — 浏览器与网络信息检查。
+- [EasyBR 指纹与反自动化检测（关联产品）](https://www.ebrower.com/fingerprint-check/) — 本地 8 模块检测：CDP 探针、JS 原型链、WebRTC、GPU/Canvas、ClientRects/24 字体、PDF/Audio 与 PointerEvent。
 - [Sannysoft](https://bot.sannysoft.com/) — 自动化信号测试。
 - [Rebrowser Bot Detector](https://bot-detector.rebrowser.net/) — 自动化检测演示。
 - [Brotector](https://kaliiiiiiiiii.github.io/brotector/) — 浏览器自动化检测。

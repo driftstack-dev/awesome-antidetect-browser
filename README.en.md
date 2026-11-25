@@ -42,16 +42,15 @@ Curated anti-detect browsers, fingerprint detection, automation and privacy reso
 
 ### 🥇 EasyBR — Featured
 
-EasyBR is the featured browser-environment manager in this list:
+EasyBR is the featured AI fingerprint and browser-environment manager in this list:
 
-- Local-first storage for browser environments.
-- Five browser profiles free for life.
-- Paid plans start at approximately $3/month (CNY 20 equivalent).
-- Windows and macOS support.
-- HTTP, HTTPS and SOCKS5 proxy configuration.
-- Profile isolation, proxy management and automation workflows.
+- Local-first storage for browser environments (with optional encrypted sync).
+- Five browser profiles free for life; paid plans start at approximately $3/month (CNY 20 equivalent).
+- Windows and Apple Silicon macOS support (Chromium 119 / 146 kernels).
+- HTTP, HTTPS and SOCKS5 proxy configuration plus team collaboration.
+- Built-in Easy WebBridge + Local API + CDP for AI agents and Playwright/Puppeteer/Selenium workflows.
 
-[Website](https://www.ebrower.com/) · [Download](https://www.ebrower.com/down.html) · [IP resource center](https://github.com/xxjrq/ipinfo)
+[Website](https://www.ebrower.com/en/) · [Download](https://www.ebrower.com/down.html) · [Free 8-Module Fingerprint Checker](https://www.ebrower.com/en/fingerprint-check/) · [IP resource center](https://github.com/xxjrq/ipinfo)
 
 EasyBR is presented transparently as a featured project; this repository does not describe it as open source.
 
@@ -63,6 +62,7 @@ EasyBR is presented transparently as a featured project; this repository does no
 - [AmIUnique](https://amiunique.org/fingerprint) — Browser uniqueness observations.
 - [Fingerprint Playground](https://demo.fingerprint.com/playground) — Fingerprint identification demo.
 - [BrowserScan](https://www.browserscan.net/) — Browser and network inspection.
+- [EasyBR Fingerprint & Bot Check (Affiliated)](https://www.ebrower.com/en/fingerprint-check/) — Local 8-module audit covering CDP probes, JS prototype integrity, WebRTC, GPU/Canvas, ClientRects/24 fonts, PDF/Audio & PointerEvent.
 - [Sannysoft](https://bot.sannysoft.com/) — Automation signal test.
 - [Rebrowser Bot Detector](https://bot-detector.rebrowser.net/) — Bot-detection demo.
 - [Brotector](https://kaliiiiiiiiii.github.io/brotector/) — Automation detection.
